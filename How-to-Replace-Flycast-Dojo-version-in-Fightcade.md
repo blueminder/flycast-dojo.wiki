@@ -25,7 +25,7 @@ From here, you should be able to run `./flycast.elf` to run Flycast Dojo on its 
 ## Mac OS
 
 1. Download the latest version of Flycast Dojo from the GitHub Releases page. Under **Assets**, look for the package that starts with `macos-flycast-dojo`.
-2. Unzip the package by double-clicking on the downloaded zip file. Right click on the **Flycast Dojo** application and select "Show Package Contents".
+2. Unzip the package by double-clicking on the downloaded zip file. Right-click on the **Flycast Dojo** application and select **Show Package Contents**.
 3. Open the `Contents` directory. Leave this window open to the side.
 4. Open your **Applications**. Right-click on **Fightcade2** icon and select **Show Package Contents**.
 
