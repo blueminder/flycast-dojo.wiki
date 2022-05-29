@@ -28,12 +28,11 @@ From here, you should be able to run `./flycast.elf` to run Flycast Dojo on its 
 2. Unzip the package by double-clicking on the downloaded zip file. Right-click on the **Flycast Dojo** application and select **Show Package Contents**.
 3. Open the `Contents` directory. Leave this window open to the side.
 4. Open your **Applications**. Right-click on **Fightcade2** icon and select **Show Package Contents**.
+5. In the new window, navigate to `Contents/MacOS/emulator/flycast`
 
 Fightcade2 | Flycast Dojo
 :-------------------------:|:-------------------------:
 <img width="400" alt="Fightcade2 -> Show Package Contents" src="https://user-images.githubusercontent.com/504581/170872551-b084e05f-4954-44e2-886b-745907649cac.png"> | <img width="400" alt="Flycast Dojo -> Show Package Contents" src="https://user-images.githubusercontent.com/504581/170871891-1e8557ba-5904-4efc-aa26-017cd650149f.png">
-
-5. In the new window, navigate to `Contents/MacOS/emulator/flycast`
 
 Fightcade2 `Contents/MacOS/emulator/flycast` | Flycast Dojo `Contents`
 :-------------------------:|:-------------------------:
