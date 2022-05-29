@@ -8,15 +8,14 @@ If you wish to revert to the version included with Fightcade in the future, keep
 
 1. Download the latest version of Flycast Dojo from the GitHub Releases page. Under **Assets**, look for the package that starts with `macos-flycast-dojo`.
 2. Unzip the package by double-clicking on the downloaded zip file. Right click on the **Flycast Dojo** application and select "Show Package Contents".
-3. Open the "Contents" directory. Leave this window open to the side.
-4. Open your "Applications" directory. Right-click on **Fightcade2** icon and select **Show Package Contents**.
+3. Open the `Contents` directory. Leave this window open to the side.
+4. Open your **Applications**. Right-click on **Fightcade2** icon and select **Show Package Contents**.
 5. In the new window, navigate to `Contents/MacOS/emulator/flycast`
 6. Replace the following files in the Fightcade2 package contents with the ones from the Flycast Dojo package contents:
-
-* Replace `flycast.osx` file with `MacOS/Flycast Dojo` file. Be sure to rename it accordingly.
-* Replace the entire `data/` directory with the `Resources/data/` directory
-* Replace `flycast_roms.json` with `Resources/flycast_roms.json`
-* Replace `Assets.car` with `Resources/Assets.car`
+  * Replace `flycast.osx` file with `MacOS/Flycast Dojo` file. Be sure to rename it accordingly.
+  * Replace the entire `data/` directory with the `Resources/data/` directory
+  * Replace `flycast_roms.json` with `Resources/flycast_roms.json`
+  * Replace `Assets.car` with `Resources/Assets.car`
 
 From here, you should be able to go into Fightcade and press "Test Game" with any compatible game to get started.
 
