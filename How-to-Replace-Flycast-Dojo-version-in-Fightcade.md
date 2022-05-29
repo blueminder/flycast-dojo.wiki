@@ -1,6 +1,6 @@
 Each Fightcade update comes with the latest stable release of Flycast Dojo for everyday use. This is a guide for those who wish to help test out new features and bug fixes in pre-release versions of Flycast Dojo while using the Fightcade matchmaking service. These can all be accessed from the [Flycast Dojo GitHub Releases](https://github.com/blueminder/flycast-dojo/releases) page.
 
-If you wish to revert to the version included with Fightcade in the future, keep a copy of the old `Fightcade/emulators/flycast` directory, or just do a reinstall of Fightcade.
+If you wish to revert to the version included with Fightcade in the future, keep a copy of the old `Fightcade/emulator/flycast` directory, or just do a reinstall of Fightcade.
 
 ## Windows
 
