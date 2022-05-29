@@ -29,15 +29,15 @@ From here, you should be able to run `./flycast.elf` to run Flycast Dojo on its 
 3. Open the `Contents` directory. Leave this window open to the side.
 4. Open your **Applications**. Right-click on **Fightcade2** icon and select **Show Package Contents**.
 
-Flycast Dojo | Fightcade2
+Fightcade2 | Flycast Dojo
 :-------------------------:|:-------------------------:
-<img width="400" alt="Flycast Dojo -> Show Package Contents" src="https://user-images.githubusercontent.com/504581/170871891-1e8557ba-5904-4efc-aa26-017cd650149f.png"> | <img width="400" alt="Fightcade2 -> Show Package Contents" src="https://user-images.githubusercontent.com/504581/170872551-b084e05f-4954-44e2-886b-745907649cac.png">
+<img width="400" alt="Fightcade2 -> Show Package Contents" src="https://user-images.githubusercontent.com/504581/170872551-b084e05f-4954-44e2-886b-745907649cac.png"> | <img width="400" alt="Flycast Dojo -> Show Package Contents" src="https://user-images.githubusercontent.com/504581/170871891-1e8557ba-5904-4efc-aa26-017cd650149f.png">
 
 5. In the new window, navigate to `Contents/MacOS/emulator/flycast`
 
-Flycast Dojo `Contents` | Fightcade2 `Contents/MacOS/emulator/flycast`
+Fightcade2 `Contents/MacOS/emulator/flycast` | Flycast Dojo `Contents`
 :-------------------------:|:-------------------------:
-<img width="300" alt="Flycast Dojo Application Contents" src="https://user-images.githubusercontent.com/504581/170872106-ef7729a2-14a5-4da6-a951-dcb7ec0c179c.png"> | <img width="300" alt="Fightcade2 Application Contents" src="https://user-images.githubusercontent.com/504581/170872122-8d5adac8-abc5-4ed9-9f84-815b35bbcbfb.png">
+<img width="300" alt="Fightcade2 Application Contents" src="https://user-images.githubusercontent.com/504581/170872122-8d5adac8-abc5-4ed9-9f84-815b35bbcbfb.png"> | <img width="300" alt="Flycast Dojo Application Contents" src="https://user-images.githubusercontent.com/504581/170872106-ef7729a2-14a5-4da6-a951-dcb7ec0c179c.png">
 
 6. Replace the following files in the Fightcade2 package contents with the ones from the Flycast Dojo package contents:
   * Replace `flycast.osx` file with `MacOS/Flycast Dojo` file. Be sure to rename it accordingly.
