@@ -24,5 +24,5 @@ _Client Steps_
 1. Install [Radmin VPN](https://www.radmin-vpn.com/)
 2. Create a New Network, set name and password.
 3. Send network password & name to other clients and have them connect to it.
-4. Run `dojolobby.exe`
-5. If need be, go to `System > Firewall Exceptions` and select `dojolobby.exe` if you are unable to see other players where they should exist.
+4. Run `flycast.exe`
+5. If need be, go to `System > Firewall Exceptions` and select `Flycast` if you are unable to see other players where they should exist.
