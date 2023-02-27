@@ -1,7 +1,6 @@
 LAN Lobbies work on any LAN or VPN that allows for multicast. Instructions below are for current popular implementations.
 
 ## Using OpenVPN
-### Quick Start
 
 _Server Steps_
 
