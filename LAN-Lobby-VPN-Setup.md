@@ -1,4 +1,11 @@
-LAN Lobbies work on any LAN or VPN that allows for multicast. Instructions below are for current popular implementations.
+LAN Lobbies work on any LAN or VPN that allows for multicast. Instructions below are for current popular solutions.
+
+## Using Radmin VPN
+1. Install [Radmin VPN](https://www.radmin-vpn.com/)
+2. Create a New Network, set name and password.
+3. Send network password & name to other clients and have them connect to it.
+4. Run `flycast.exe`
+5. If need be, go to `System > Firewall Exceptions` and select `Flycast` if you are unable to see other players where they should exist.
 
 ## Using OpenVPN
 
@@ -20,9 +27,3 @@ _Client Steps_
 10. Run `netsh int ipv4 set interface "OpenVPN TAP-Windows6" metric=5` where `"OpenVPN TAP-Windows6"` is the name of your interface.
 11. Run `flycast.exe`
 
-## Using Radmin VPN
-1. Install [Radmin VPN](https://www.radmin-vpn.com/)
-2. Create a New Network, set name and password.
-3. Send network password & name to other clients and have them connect to it.
-4. Run `flycast.exe`
-5. If need be, go to `System > Firewall Exceptions` and select `Flycast` if you are unable to see other players where they should exist.
