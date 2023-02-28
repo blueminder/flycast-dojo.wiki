@@ -6,6 +6,7 @@ LAN Lobbies work on any LAN or VPN that allows for multicast. Instructions below
 3. Send network password & name to other clients and have them connect to it.
 4. Run `flycast.exe`
 5. If need be, go to `System > Firewall Exceptions` and select `Flycast` if you are unable to see other players where they should exist.
+
 ![image](https://user-images.githubusercontent.com/504581/221845467-6fd140b7-3243-4fc7-ab44-177d399155dd.png)
 
 ## Using OpenVPN
