@@ -29,3 +29,7 @@ _Client Steps_
 10. Run `netsh int ipv4 set interface "OpenVPN TAP-Windows6" metric=5` where `"OpenVPN TAP-Windows6"` is the name of your interface.
 11. Run `flycast.exe`
 
+## Firewall Port Rules
+* UDP 6000 (Lobby Host)
+* UDP 52001 (Multicast Lobby Beacon)
+* UDP 19713 (Default GGPO Port)
