@@ -1,4 +1,4 @@
-LAN Lobbies work on any LAN or VPN that allows for multicast. Instructions below are for current popular solutions.
+LAN Lobbies work on any LAN or VPN that allows for multicast. If you are hosting a game, you should make sure your firewall allows incoming connections to your application. Instructions below are for current popular solutions.
 
 ## Using Radmin VPN
 1. Install [Radmin VPN](https://www.radmin-vpn.com/)
