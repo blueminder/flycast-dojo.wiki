@@ -32,4 +32,5 @@ _Client Steps_
 ## Firewall Port Rules
 * UDP 6000 (Lobby Host)
 * UDP 52001 (Multicast Lobby Beacon)
+  * Allow Incoming Connections
 * UDP 19713 (Default GGPO Port)
