@@ -2,7 +2,7 @@ To make switching versions simpler, I made this script to automatically back up 
 
 Once you're set up, you can launch this script every time you want to switch between versions without having to manually rename folders yourself.
 
-1. Download the zip file for the latest Flycast Dojo release here: https://github.com/blueminder/flycast-dojo/releases
+1. Download the zip file for the latest Flycast Dojo release here (listed under **Assets**): https://github.com/blueminder/flycast-dojo/releases
 2. Download [SwitchFlycast.bat](https://flycast.dojo.ooo/SwitchFlycast.bat).
 3. Place both `SwitchFlycast.bat` and `flycast-dojo-<version>.zip` into your `Fightcade\emulator` folder.
 
