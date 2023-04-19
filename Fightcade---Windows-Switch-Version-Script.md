@@ -16,4 +16,6 @@ Once you're set up, you can launch this script every time you want to switch bet
 
 ![image](https://user-images.githubusercontent.com/504581/232937764-1e3ac5f8-4687-4e8d-98bb-feef2d47f6e8.png)
 
-No files are removed in this process, so you will still have your old files intact in the `flycast_previous` folder. If you ever want to revert to your old setup, just delete the folder containing the version you wish to remove, and make sure the folder you want to keep is named `flycast`.
+No files are removed in this process, so you will still have your old files intact in the `flycast_previous` folder.
+
+If you ever want to revert to your old setup, just delete the folder containing the version you wish to remove, and make sure the folder you want to keep is named `flycast`.
