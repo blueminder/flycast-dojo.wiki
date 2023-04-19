@@ -1,6 +1,6 @@
-To make switching versions simpler, I made this script to automatically back up your old version, install the new version, and copy over your files (including controller mappings, ROMs, and BIOS files).
+To make switching versions simpler, I made this script to automatically back up your old version, install the new version, and copy over your old files (including controller mappings, ROMs, and BIOS files).
 
-Once you're set up, you can continue on this script every time you want to switch between versions without having to manually copy files yourself.
+Once you're set up, you can launch this script every time you want to switch between versions without having to manually rename folders yourself.
 
 1. Download the zip file for the latest Flycast Dojo release here: https://github.com/blueminder/flycast-dojo/releases
 2. Download [SwitchFlycast.bat](https://flycast.dojo.ooo/SwitchFlycast.bat).
