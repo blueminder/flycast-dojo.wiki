@@ -18,7 +18,8 @@ From here, you should be able to run `flycast.exe` to run Flycast Dojo on its ow
 
 1. Download the latest version of Flycast Dojo from the GitHub Releases page. Under **Assets**, look for the package that starts with `linux-flycast-dojo`.
 2. Extract the package with your favorite extraction tool, or by doing `tar zxvf linux-flycast-dojo-<version>.tar.gz`.
-3. Copy the contents of the `flycast-dojo-<version>` directory to `Fightcade/emulator/flycast`, replacing all the files in the process.
+3. Copy the contents of the `flycast-dojo-<version>` directory to `Fightcade/emulator/flycast`.
+4. Rename `flycast.elf` to something else and rename the AppImage file to `flycast.elf`.
 
 From here, you should be able to run `./flycast.elf` to run Flycast Dojo on its own, or go into Fightcade and press "Test Game" with any compatible game to get started.
 
