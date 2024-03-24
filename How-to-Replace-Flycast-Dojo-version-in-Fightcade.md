@@ -4,6 +4,8 @@ If you wish to revert to the version included with Fightcade in the future, keep
 
 ## Windows
 
+The easiest way to replace the version in Windows is to use [this script](https://github.com/blueminder/flycast-dojo/wiki/Fightcade---Windows-Switch-Version-Script). Otherwise, you can manually replace it by following the instructions below.
+
 *Note: The Windows version of Flycast Dojo has an auto-updater that will do this process for you if there is a new stable version available before Fightcade is able to update. To use this, just click on the version number when you open `flycast.exe` by itself. Otherwise, if the newer release is a pre-release, you will still have to follow the steps below.*
 
 1. Download the latest version of Flycast Dojo from the GitHub Releases page. Under **Assets**, look for the package that starts with `flycast-dojo`.
